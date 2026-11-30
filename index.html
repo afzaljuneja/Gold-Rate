@@ -210,6 +210,7 @@ async function fetchOunce(){
 const row = r => `<div class="rate-row"><span class="u">${r[1]}</span><span class="k">${r[0]}</span><span class="p">${r[2]}</span></div>`;
 
 function render(p){
+p = p - 25;
   $("ounceUSD").innerText = "سعر الأونصة (USD): " + Math.floor(p);
   const p24k = (p * 1.4485 + 25) / 116.64;
 
